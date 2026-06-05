@@ -50,7 +50,7 @@ Dar permisos de ejecución:
 bash
 chmod +x /home/kali-linux/stp_root_attack.py
 
-🪜 Pasos de ejecución
+Pasos de ejecución
 Paso 1 — SW1: Ver Root Bridge antes del ataque
 bash
 show spanning-tree vlan 10
@@ -165,8 +165,8 @@ if __name__ == "__main__":
     stp_root_attack(iface, interval)
 
 🛡️ Contramedida aplicada
-PortFast + BPDU Guard en SW1:
 
+PortFast + BPDU Guard en SW1:
 SW1(config)# interface e0/1
 SW1(config-if)# spanning-tree portfast
 SW1(config-if)# spanning-tree bpduguard enable
